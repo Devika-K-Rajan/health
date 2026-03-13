@@ -1,0 +1,36 @@
+{
+  "intents": [
+    {
+      "tag": "depression",
+      "responses": [
+        "I'm really sorry you're feeling this way.",
+        "You are not alone. It might help to talk to someone you trust.",
+        "Consider speaking with a mental health professional."
+      ]
+    },
+    {
+      "tag": "anxiety",
+      "responses": [
+        "Take a deep breath. You're safe right now.",
+        "Try grounding yourself. Focus on 5 things you can see.",
+        "It's okay to feel anxious sometimes."
+      ]
+    },
+    {
+      "tag": "stress",
+      "responses": [
+        "You’ve been handling a lot lately.",
+        "Try taking a short break and relaxing.",
+        "Prioritize small tasks one at a time."
+      ]
+    },
+    {
+      "tag": "normal",
+      "responses": [
+        "That's great to hear!",
+        "Keep maintaining your positive mindset.",
+        "I'm happy you're feeling okay."
+      ]
+    }
+  ]
+}
